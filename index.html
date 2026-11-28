@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Birthday Wish</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Ctext y='8.5' font-size='9'%3E🎂%3C/text%3E%3C/svg%3E"><style>
 :root{--a1:#e8b4a0;--a2:#b76e79;--a3:#fbe3dc;--bg:#f4f7f5;--stg:radial-gradient(circle at 50% 45%,#3a2a14,#120c06 70%);color-scheme:light}
-*{box-sizing:border-box;margin:0}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;background:var(--bg);color:#18231f;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
 body.lock{touch-action:none;user-select:none;-webkit-user-select:none;overflow:hidden;overscroll-behavior:none}
 .st{position:fixed;inset:0;display:none;z-index:1}.st.on{display:flex}
@@ -11,10 +11,10 @@ body.lock{touch-action:none;user-select:none;-webkit-user-select:none;overflow:h
 h1{font:650 25px system-ui,-apple-system,sans-serif;letter-spacing:-.045em;color:#153d2c}.sub{color:#718078;opacity:1;font-size:13px;margin-top:7px}
 label{display:block;font-size:11px;letter-spacing:.045em;text-transform:none;color:#63756a;opacity:1;margin:19px 0 7px;font-weight:600}
 input,textarea{width:100%;padding:12px 14px;border-radius:14px;border:1px solid #dce5df;background:#f9fbfa;color:#18231f;font:inherit;outline:0;transition:.25s}
-input:focus,textarea:focus{border-color:#3a9870;box-shadow:0 0 0 3px #3a98701c}
+input:focus,textarea:focus{border-color:#3a9870;box-shadow:0 0 0 3px #3a98701c}\nbutton,a,[role="button"],svg{ -webkit-tap-highlight-color:transparent }\nbutton:focus:not(:focus-visible){outline:none;box-shadow:none}\nbutton:focus-visible{outline:2px solid #176b4b;outline-offset:3px}
 .sw{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .sw button{height:58px;border-radius:18px;border:2px solid transparent;cursor:pointer;color:#fff;font-size:12px;font-weight:700;text-shadow:0 1px 3px #0005;transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden;box-shadow:0 3px 10px #102b1a12}
-.sw button.on{border-color:#fff;transform:translateY(-2px);box-shadow:0 0 0 3px #247b571e,0 8px 18px #0002}.sw button:active{transform:scale(.97).sw button::after{content:"✓";position:absolute;right:9px;top:8px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#ffffff35;opacity:0;transition:.2s}.sw button.on::after{opacity:1}
+.sw button.on{border-color:#fff;transform:translateY(-2px);box-shadow:0 0 0 3px #247b571e,0 8px 18px #0002}.sw button:active{transform:scale(.97)}.sw button::after{content:"✓";position:absolute;right:9px;top:8px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#ffffff35;opacity:0;transition:.2s}.sw button.on::after{opacity:1}
 .btn{width:100%;margin-top:16px;padding:15px;border:0;border-radius:16px;font-weight:650;font-size:15px;font-family:inherit;color:#fff;background:#176b4b;cursor:pointer;transition:.25s;box-shadow:0 6px 16px #176b4b16}
 .btn:hover{transform:translateY(-1px);filter:brightness(1.04)}.btn.g{background:#fff;color:#245640;border:1px solid #dbe7df;box-shadow:none}
 #lk{display:none;margin-top:12px;font-size:11px;opacity:.55;word-break:break-all;max-height:64px;overflow:auto}
