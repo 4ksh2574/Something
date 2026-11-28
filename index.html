@@ -5,10 +5,10 @@ html,body{height:100%;background:var(--bg);color:#eef;font-family:system-ui,-app
 body.lock{touch-action:none;user-select:none;-webkit-user-select:none;overflow:hidden;overscroll-behavior:none}
 .st{position:fixed;inset:0;display:none;z-index:1}.st.on{display:flex}
 #fx{position:fixed;inset:0;z-index:50;pointer-events:none;width:100%;height:100%}
-#s0{align-items:flex-start;justify-content:center;overflow-y:auto;padding:20px;background:radial-gradient(circle at 20% 10%,#1b2540,transparent 50%),radial-gradient(circle at 85% 90%,#2a1a33,transparent 50%),var(--bg)}
-.glass{width:min(480px,100%);margin:auto;padding:26px;border-radius:24px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 20px 60px #0008;animation:rise .7s both}
+#s0{align-items:center;justify-content:center;overflow-y:auto;padding:16px;background:var(--bg)}
+.glass{width:min(480px,100%);margin:auto;padding:22px 20px;border-radius:20px;background:transparent;border:0;box-shadow:none;animation:rise .45s both}
 @keyframes rise{from{opacity:0;transform:translateY(20px)}}
-h1{font:600 26px Georgia,serif;color:var(--a1)}.sub{opacity:.6;font-size:14px;margin-top:4px}
+h1{font:600 23px Georgia,serif;color:var(--a1)}.sub{opacity:.55;font-size:13px;margin-top:5px}
 label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin:16px 0 6px}
 input,textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.3);color:#fff;font:inherit;outline:0;transition:.25s}
 input:focus,textarea:focus{border-color:var(--a1);box-shadow:0 0 0 3px #ffffff14}
